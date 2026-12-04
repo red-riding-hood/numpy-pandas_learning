@@ -1,4 +1,4 @@
-# AI Journey
+# AI002
 
 This repository documents my learning journey in AI Engineering and Large Language Model (LLM) applications.
 
