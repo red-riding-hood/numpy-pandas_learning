@@ -1,0 +1,23 @@
+# Tutorial 07 provider settings. API keys are entered through a hidden prompt.
+provider: "ollama" # ollama, "openrouter"
+
+# OpenRouter model (free)
+openrouter_model: "nvidia/nemotron-3-ultra-550b-a55b:free"
+
+# Alternative local model
+#ollama_model: "qwen3:4b"
+ollema_model: "deepseek-r1:1.5b"
+ollama_host: "http://127.0.0.1:11434"
+run_live: true
+
+# Legacy Tutorial 02 options; Tutorial 07 does not use these fields.
+api_base: ""
+api_key: "" # Never store real keys here
+
+# Optional generation parameters
+temperature: null
+top_p: null
+presence_penalty: null
+frequency_penalty: null
+reasoning_effort: null
+max_tokens: null
