@@ -44,7 +44,7 @@ def dense_vector_search_example(client:MilvusClient,query:str,limit:int=5):
         collection_name="demo_collection", # 集合名称
         data=[dense_vecs], # 查询向量
         anns_field="dense_vector", # 稠密向量字段名称
-        search_params={"metric_type":"cosine"}, # 相似度度量类型
+        search_params={"metric_type":"L2"}, # 相似度度量类型
         limit=limit, # 返回的结果数量
         output_fields=["id","metadata","text"], # 输出字段
 
@@ -55,7 +55,7 @@ def dense_vector_search_example(client:MilvusClient,query:str,limit:int=5):
 def sparse_vector_search_example(client:MilvusClient,query:str,limit:int=5):
     # 稀疏向量搜索实例： 相似度查找  IP(打分) ；SPARSE_INVERTED_INDEX（倒排索引）
     model = get_bge_m3_model()
-    sparse_vecs, _=encode_query(model,query)
+    _, sparse_vecs=encode_query(model,query)
     result = client.search(
         collection_name="demo_collection", # 集合名称
         data=[sparse_vecs], # 查询向量
