@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python3 -c ' *)",
-      "Bash(C:/Users/16384/.conda/envs/AI001/python.exe -c ' *)"
-    ]
-  }
-}
