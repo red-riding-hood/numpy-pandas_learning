@@ -54,6 +54,7 @@ for chunk in agent.stream(
         ]
     },
     # 关键点 4：在多次调用中使用相同的 thread_id，模型会记住之前的对话
-    config={"configurable": {"thread_id": "abcedf"}},
+    # config={"configurable": {"thread_id": "abcedf"}},
+	config={"configurable": {"thread_id": "abc123"}},
 ):
 	print(chunk, end="\n\n")

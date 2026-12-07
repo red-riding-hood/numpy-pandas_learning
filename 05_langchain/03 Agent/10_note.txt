@@ -1,0 +1,25 @@
+1.创建智能体，基于langchain调用工具
+
+2.定义工具
+    search = tavilySearch(max_results=5)
+    tools = [search] #工具列表
+
+3.创建代理-智能体
+    agent = create_agent(
+        model = llm,
+        tools = tools,
+        system_prompt="你是一个会调用工具的助手，回答问题“
+    )
+
+    agent.invoke( )
+    await agent.ainvoke()
+    agent.stream()
+
+4.langsmith——监控
+
+5.MCP
+    stdio 本地工具开发
+    streamable http 基于联网远程工具调用 重点（12306/maps/天气）
+    sse（淘汰）
+
+中间件：面向切面编程（业务的功能扩展——日志、聊天总结、审核、重试、限流）
